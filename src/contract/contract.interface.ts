@@ -1,0 +1,26 @@
+export interface Contract{
+    id: number,
+    contratoUnico: string,
+    bancoOrigem: string,
+    nomebanco: string,
+    carteira: string,
+    nome: string,
+    cpf: string,
+    uf: string,
+    valorrisco: number,
+    atraso: number,
+    faixaatraso: string,
+    atrasocongelado: number,
+    faixaatrasocongelado: string,
+    fase: string,
+    nomefase: string,
+    produto: string,
+    plano: number,
+    parcelamaisantiga: number,
+    valorparcela: number,
+    dataimportacao: Date
+    databaixa: Date | null,
+    dataexpiracao: Date | null,
+    datavencimento: Date,
+    segmento: string
+}

@@ -18,9 +18,9 @@ export interface Contract{
     plano: number,
     parcelamaisantiga: number,
     valorparcela: number,
-    dataimportacao: Date
-    databaixa: Date | null,
-    dataexpiracao: Date | null,
-    datavencimento: Date,
+    dataimportacao: string
+    databaixa: string | null,
+    dataexpiracao: string | null,
+    datavencimento: string,
     segmento: string
 }

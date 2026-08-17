@@ -8,18 +8,18 @@ export class ContractControllerV1 {
 
 
   @Get('GetAvailableFilteringBanks')
-  getByAvailableFilteringBanks() {
-    return '';
+  getAvailableFilteringBanks() {
+    return this.contractService.getAvailableFilteringBanks();
   }
 
   @Get('GetByDocument')
-  getByDocument(@Query('documentNumber') documentNumber:string, @Query('bankId') bankId?:number) {
-    return '';
+  getByDocument(@Query('documentNumber') documentNumber:string, @Query('bankId') bankId?:string) {
+    return this.contractService.getByDocument(documentNumber, bankId);
   }
 
   @Get('GetByContractNumber')
-  getByContractNumber(@Query('contractNumber') contractNumber:string, @Query('bankId') bankId?:number) {
-    return '';
+  getByContractNumber(@Query('contractNumber') contractNumber:string, @Query('bankId') bankId?:string) {
+    return this.contractService.getByContractNumber(contractNumber, bankId);
   }
 
 }
